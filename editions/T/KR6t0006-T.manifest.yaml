@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0006/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0006/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0006_001-T.yaml, hash: 'sha256:dd7e30381e8c4565bc9f53bea0ddeb87a4668cf05a559940039d1c573f0014c3'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0006_001-T.markers.yaml, hash: 'sha256:eafd8c9b72fda912851f17263b8b0ffe4065ddfc1fc17458e1d85bc5b129be6e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 2155
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0006_T_001-0048c02.h.1
+    span:
+    - body
+    - 0
+    - 2155
+  label: 法相燈明記
+  type: section
+  level: 2
+metadata:
+  title: 法相燈明記
+  identifiers:
+    krp: KR6t0006
+    canon: T
+    vol: '71'
+    'no': '2310'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0006.xml
+  edition:
+    short: T
+hash: sha256:460e7b05e14bdcc9b619cd9ea4bdc5c2a49743b69a3de5ce54bc03047bf50807
